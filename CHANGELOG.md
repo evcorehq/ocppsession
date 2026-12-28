@@ -1,0 +1,17 @@
+# Changelog
+
+All notable changes to this project are listed in this file.
+
+The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
+with the section names of Conventional Changelog. The project follows
+[Semantic Versioning](https://semver.org/spec/v2.0.0.html).
+
+## [Unreleased]
+
+### Features
+
+- Add the OCPP-J session rules that every OCPP version shares: `Session`,
+  `PendingCall`, `Outgoing`, `Direction`, `MessageKey`, `ResponseTimeout`, the
+  `SessionStore` port and `MemoryStore`. They come from `ocppcore` v0.1.0
+  without a change. To move, replace the import
+  `github.com/evcorehq/ocppcore` with `github.com/evcorehq/ocppsession`.
